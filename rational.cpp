@@ -60,7 +60,7 @@ public:
     {
         if (d == other.d)
         {
-            return n == other.n;
+            return n < other.n;
         }
         else
         {
